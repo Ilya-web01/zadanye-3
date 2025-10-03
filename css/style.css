@@ -1,0 +1,49 @@
+@font-face {
+    font-family: airport;
+    src: url(../font/Airport.ttf);
+}
+.header-top{
+    display: flex;
+}
+.header-text{
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: airport;
+    transform: skewY(-10deg);
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 2px red;
+}
+.header-logo img{
+    width: 15vw;
+    height: auto;
+}
+.line{
+    display: flex;
+}
+.line-content{
+    margin: 10px 10px;
+    padding: 15px;
+    border: 2px rgb(41, 5, 241) solid;
+    border-radius: 5px;
+    box-shadow: 3px 3px 3px hotpink;
+    background-color: gray;
+}
+.line-nav ul{
+    list-style: none;
+    margin: 10px;
+    padding: 0px;
+}
+.line-nav ul li{
+    border: 2px solid black;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    padding: 5px;
+    text-align: center;
+    background-color: rosybrown;
+    font-weight: bold;
+}
+body{
+    background-image: linear-gradient(to right, #bdc3c7 0%, #2c3e50 100%);
+}
